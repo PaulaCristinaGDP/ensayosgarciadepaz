@@ -18,3 +18,5 @@ Imports:
     DBI,
     RPostgres
 Config/roxygen2/version: 8.1.1
+URL: https://github.com/PaulaCristinaGDP/ensayosgarciadepaz
+BugReports: https://github.com/PaulaCristinaGDP/ensayosgarciadepaz/issues
